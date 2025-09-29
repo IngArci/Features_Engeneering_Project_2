@@ -1,0 +1,30 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Archivos de dependencias compilados
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de Jupyter
+.ipynb_checkpoints/
+
+# Archivos grandes / datasets
+dataset/application_train_aai.csv
+dataset/application_test_aai.csv
+dataset/HomeCredit_columns_description.csv
+
+# Logs y resultados
+*.log
+*.out
+*.tmp
+
+# Archivos de entorno / configuración local
+*.env
